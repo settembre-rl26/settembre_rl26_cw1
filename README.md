@@ -4,7 +4,7 @@
 
 This repository contains the first Hands-on Class assignment for the Robotics Lab course.
 
-The objective is to develop a ROS 2 application consisting of two C++ nodes communicating through a topic, using a custom message interface.
+The objective is to develop a ROS 2 application consisting of two nodes communicating through a topic, using a custom message interface.
 
 The project also demonstrates the use of ROS 2 parameters and launch files to configure and execute multiple nodes.
 
@@ -150,7 +150,4 @@ ros2 topic hz /robot_state
 ```
 
 ## Conclusion
-
-The application demonstrates the main concepts of ROS 2 communication, including publisher/subscriber nodes, custom message interfaces, parameters, and launch files.
-
 All the required functionalities were successfully implemented and tested.
